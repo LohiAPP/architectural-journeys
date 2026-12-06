@@ -7,9 +7,11 @@ interface HeroProps {
   eyebrow?: string;
   titleLine1?: React.ReactNode;
   titleLine2?: React.ReactNode;
+  titleClassName?: string;
   description?: string;
   buttonText?: string;
   buttonLink?: string;
+  centered?: boolean;
 }
 
 export function Hero({
@@ -21,9 +23,11 @@ export function Hero({
       as <span className="text-[var(--clay)]">emotion.</span>
     </>
   ),
+  titleClassName,
   description = "An independent studio designing quiet, human-scaled buildings that age with grace — from courtyard homes to hillside retreats.",
   buttonText = "VIEW PORTFOLIO →",
-  buttonLink = "/projects"
+  buttonLink = "/projects",
+  centered = false
 }: HeroProps) {
   const [y, setY] = useState(0);
   
@@ -47,10 +51,14 @@ export function Hero({
 
       {/* Left Vertical Text */}
       <div 
-        className="hidden md:block absolute left-4 top-1/2 -translate-y-1/2 text-[10px] tracking-[0.4em] uppercase text-[var(--cream)]/60 z-10" 
-        style={{ writingMode: "vertical-rl", transform: "rotate(180deg)" }}
+        className="hidden md:block absolute left-4 top-1/2 -translate-y-1/2 text-[10px] tracking-[0.4em] uppercase text-[var(--cream)]/85 z-10" 
+        style={{
+          writingMode: "vertical-rl",
+          transform: "rotate(180deg)",
+          textShadow: "-1px -1px 0 rgba(0,0,0,0.5), -2px -2px 0 rgba(0,0,0,0.38), -3px -3px 0 rgba(0,0,0,0.25), -4px -4px 8px rgba(0,0,0,0.7)",
+        }}
       >
-        EST · MMXVIII
+        EST · MMXXVI
       </div>
 
       {/* Right Vertical Text */}
@@ -61,39 +69,50 @@ export function Hero({
         VISION · CRAFT · SILENCE
       </div>
 
-      <div className="absolute inset-0 flex flex-col justify-between px-6 pb-10 pt-40 md:px-14 md:pt-48 md:pb-14">
+      <div className="absolute inset-0 flex flex-col justify-between px-6 pb-16 pt-32 md:px-14 md:pt-40 md:pb-20">
         <div className="flex items-center justify-between text-[var(--cream)]/80">
-          <span className="text-hairline">Est. 2004 — Hyderabad & Vijayawada · India</span>
+          <span className="text-hairline">Hyderabad & Vijayawada · India</span>
           <span className="text-hairline hidden md:block">N 12°58′ · E 77°35′</span>
         </div>
 
-        <div className="max-w-[1400px]">
-          <p className="text-[10px] uppercase tracking-[0.3em] mb-6 text-[var(--cream)]/70">
+        <div className={centered ? "my-auto w-full flex flex-col items-center text-center max-w-[1400px] mx-auto py-6" : "max-w-[1400px]"}>
+          <p className={`text-[10px] uppercase tracking-[0.3em] mb-6 text-[var(--cream)]/70 ${centered ? "text-center" : ""}`}>
             {eyebrow}
           </p>
-          <h1 className="font-display text-[15vw] leading-[0.88] text-[var(--cream)] md:text-[11vw]">
-            <span className="block mask-reveal" style={{ animationDelay: "0.1s" }}>
-              {titleLine1}
-            </span>
-            <span className="block mask-reveal italic text-[var(--cream)]/90" style={{ animationDelay: "0.35s" }}>
-              {titleLine2}
-            </span>
+          <h1 className={`font-display text-[var(--cream)] ${titleClassName || "text-[11vw] leading-[0.94] md:text-[7.5vw]"}`}>
+            {titleLine1 && (
+              <span className="block mask-reveal" style={{ animationDelay: "0.1s" }}>
+                {titleLine1}
+              </span>
+            )}
+            {titleLine2 && (
+              <span className="block mask-reveal italic text-[var(--cream)]/90" style={{ animationDelay: "0.35s" }}>
+                {titleLine2}
+              </span>
+            )}
           </h1>
-          <div className="mt-10 flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
-            <p className="max-w-md text-[15px] leading-relaxed text-[var(--cream)]/80">
+          <div className={centered ? "mt-8 flex flex-col items-center text-center max-w-xl mx-auto" : "mt-10 flex flex-col items-start justify-between gap-6 md:flex-row md:items-end"}>
+            <p className={`text-[15px] leading-relaxed text-[var(--cream)]/80 ${centered ? "text-center max-w-lg" : "max-w-md"}`}>
               {description}
             </p>
-            <div className="flex items-center gap-4">
-              {buttonText && (
+            {buttonText && (
+              <div className="flex items-center gap-4 mt-6">
                 <Link to={buttonLink}>
                   <Magnetic className="rounded-full bg-[var(--cream)] px-7 py-4 text-[11px] font-medium uppercase tracking-[0.24em] text-[var(--ink)] cursor-pointer">
                     {buttonText}
                   </Magnetic>
                 </Link>
-              )}
-            </div>
+              </div>
+            )}
           </div>
         </div>
+
+        {centered && (
+          <div className="flex items-center justify-between text-[var(--cream)]/80 invisible pointer-events-none select-none" aria-hidden="true">
+            <span className="text-hairline">Hyderabad & Vijayawada · India</span>
+            <span className="text-hairline hidden md:block">N 12°58′ · E 77°35′</span>
+          </div>
+        )}
       </div>
     </section>
   );

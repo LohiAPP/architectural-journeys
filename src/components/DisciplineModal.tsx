@@ -1,17 +1,11 @@
 import { useEffect } from "react";
-import archResidential from "@/assets/arch_residential_1786438080484.jpg";
-import archApartments from "@/assets/arch_apartments_1786438106244.jpg";
-import archCommercial from "@/assets/arch_commercial_1786438127360.jpg";
-import archInstitutional from "@/assets/arch_institutional_1786438145110.jpg";
-import archHospital from "@/assets/arch_hospital_1786438159549.jpg";
-import archElevation from "@/assets/arch_elevation_1786438172299.jpg";
 
 import intResidential from "@/assets/int_residential_1786438197168.jpg";
 import intOffice from "@/assets/int_office_1786438212890.jpg";
-import intCommercial from "@/assets/int_commercial_1786438370168.jpg";
 import intLiving from "@/assets/int_living_1786438583641.jpg";
 import intKitchen from "@/assets/int_kitchen_1786438640710.jpg";
-import intWorkspace from "@/assets/int_workspace_1786438670208.jpg";
+import modCot from "@/assets/mod_cot.jpg";
+import modWardrobe from "@/assets/mod_wardrobe.jpg";
 
 import landResidential from "@/assets/land_residential_1786439043058.jpg";
 import work1 from "@/assets/work1.jpg";
@@ -29,7 +23,13 @@ import darkImg from "@/assets/dark-section.jpg";
 export const disciplinesData = {
   Architecture: {
     title: "Architecture",
-    images: [archResidential, archApartments, archCommercial, archInstitutional, archHospital, archElevation],
+    images: [
+      "/Disciplies/Architecture/Picture1.jpg",
+      "/Disciplies/Architecture/Picture2.jpg",
+      "/Disciplies/Architecture/Picture3.jpg",
+      "/Disciplies/Architecture/Picture4.jpg",
+      "/Disciplies/Architecture/Picture5.jpg",
+    ],
     categories: [
       "Residential architecture",
       "Apartments",
@@ -40,9 +40,16 @@ export const disciplinesData = {
     ],
     description: "We create functional architectural solutions with smart planning and strong execution."
   },
-  "Interior Design": {
-    title: "Interior Design",
-    images: [intResidential, intOffice, intCommercial, intLiving, intKitchen, intWorkspace],
+  Interior: {
+    title: "Interior",
+    images: [
+      "/Disciplies/Interior/Picture6.png",
+      "/Disciplies/Interior/Picture7.png",
+      "/Disciplies/Interior/Picture8.png",
+      "/Disciplies/Interior/Picture9.png",
+      "/Disciplies/Interior/Picture10.png",
+      "/Disciplies/Interior/Picture11.jpg",
+    ],
     categories: [
       "Residential interiors",
       "Office interiors",
@@ -52,6 +59,19 @@ export const disciplinesData = {
       "Contemporary workspace interiors"
     ],
     description: "We design spaces that balance aesthetic elegance with everyday functionality."
+  },
+  "Modular Furniture": {
+    title: "Modular Furniture",
+    images: [intKitchen, modWardrobe, modCot, intOffice, intLiving, intResidential],
+    categories: [
+      "Modular kitchens",
+      "Wardrobes",
+      "Cots",
+      "Office furniture",
+      "Sofas",
+      "Accent furniture"
+    ],
+    description: "Precision-crafted modular furniture tailored to your architecture — combining functional joinery, ergonomics, and enduring materials."
   },
   Landscaping: {
     title: "Landscaping",
@@ -73,8 +93,8 @@ export const disciplinesData = {
     ],
     description: "We blend natural elements to create serene, sustainable outdoor environments."
   },
-  "Renovation Works": {
-    title: "Renovation Works",
+  Renovation: {
+    title: "Renovation",
     images: [
       hero,
       matStone,
@@ -142,7 +162,7 @@ export function DisciplineModal({ disciplineKey, onClose }: DisciplineModalProps
     <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6 md:p-10">
       {/* Backdrop */}
       <div 
-        className="absolute inset-0 bg-black/40 backdrop-blur-sm transition-opacity"
+        className="absolute inset-0 bg-black/60 transition-opacity"
         onClick={onClose}
       />
       

@@ -1,6 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
-import heroImg from "@/assets/hero.jpg";
 import featuredImg from "@/assets/featured.jpg";
 import work1 from "@/assets/work1.jpg";
 import work2 from "@/assets/work2.jpg";
@@ -104,19 +103,45 @@ function Marquee() {
 }
 
 function BrandPartners() {
+  const logos = [
+    { name: "Hettich", src: "/logos/hettich.svg" },
+    { name: "Häfele", src: "/logos/hafele.svg" },
+    { name: "Blum", src: "/logos/blum.svg" },
+    { name: "Higold", src: "/logos/higold.png" },
+    { name: "Dorset", src: "/logos/dorset.png" },
+    { name: "Kesseböhmer", src: "/logos/kesseboehmer.png", invert: true },
+    { name: "CenturyPly", src: "/logos/century.png" },
+    { name: "Austin Plywood", src: "/logos/austin.png" },
+    { name: "Hunsur Plywood", src: "/logos/hunsur.png" },
+    { name: "Sylvan Ply", src: "/logos/sylvan.png" },
+    { name: "Greenply", src: "/logos/greenply.svg" },
+    { name: "Merino", src: "/logos/merino.png" },
+    { name: "Action Tesa", src: "/logos/action-tesa.png" },
+  ];
+
   return (
     <section className="bg-[var(--cream)] px-6 py-20 md:px-10">
       <div className="mx-auto max-w-[1600px] border-b border-[var(--ink)]/10 pb-20">
         <p className="text-center text-xs uppercase tracking-[0.3em] text-[var(--ink-soft)] mb-12">
           Trusted By Our Brand Partners
         </p>
-        <div className="flex flex-wrap items-center justify-center gap-12 md:gap-24 opacity-40 grayscale">
-          {/* Placeholders for logos to be given by clients later */}
-          <div className="h-8 w-32 bg-[var(--ink)]/20 animate-pulse rounded" />
-          <div className="h-8 w-24 bg-[var(--ink)]/20 animate-pulse rounded" />
-          <div className="h-10 w-32 bg-[var(--ink)]/20 animate-pulse rounded" />
-          <div className="h-8 w-28 bg-[var(--ink)]/20 animate-pulse rounded" />
-          <div className="h-8 w-36 hidden md:block bg-[var(--ink)]/20 animate-pulse rounded" />
+        <div className="flex flex-wrap items-center justify-center gap-x-10 gap-y-8 md:gap-x-14 md:gap-y-10">
+          {logos.map((logo) => (
+            <div
+              key={logo.name}
+              className="flex h-12 w-28 md:h-14 md:w-32 items-center justify-center"
+              title={logo.name}
+            >
+              <img
+                src={logo.src}
+                alt={logo.name}
+                loading="lazy"
+                className={`max-h-full max-w-full object-contain grayscale opacity-75 transition-all duration-300 hover:grayscale-0 hover:opacity-100 ${
+                  logo.invert ? "invert" : ""
+                }`}
+              />
+            </div>
+          ))}
         </div>
       </div>
     </section>
@@ -158,7 +183,7 @@ function Featured() {
             "A pavilion carved into a slope — where the horizon becomes the ceiling and stone remembers monsoon light."
           </p>
           <div className="col-span-4 col-start-1 self-end text-sm leading-relaxed text-[var(--ink-soft)] md:col-start-9">
-            The residence is organised around a still black-granite pool that
+            The pavilion is organised around a still black-granite pool that
             mirrors the sky between the two wings. Kota stone, teak battens and
             board-formed concrete anchor the composition to the land.
           </div>
@@ -173,16 +198,16 @@ function Works() {
     {
       id: "mr-aditya",
       img: "/projects/Mr. Aditya/2 (3).jpeg",
-      name: "Mr. Aditya Residence",
-      place: "Private Residence",
+      name: "Mr. Aditya",
+      place: "Private Interior",
       year: "2024",
       tag: "Interior"
     },
     {
       id: "mr-mansa",
       img: "/projects/Mr.Mansa/WhatsApp Image 2026-10-10 at 3.09.30 PM.jpeg",
-      name: "Mr. Mansa Residence",
-      place: "Family Residence",
+      name: "Mr. Mansa",
+      place: "Family Interior",
       year: "2024",
       tag: "Residential"
     },
@@ -241,8 +266,10 @@ function Philosophy() {
     <section id="studio" className="relative px-6 pt-40 pb-24 md:px-10 md:pt-56 md:pb-32">
       <div className="mx-auto max-w-[1600px]">
         <p className="text-hairline text-[var(--ink-soft)]">The Studio</p>
-        <h2 className="font-display mt-8 max-w-[16ch] text-[13vw] leading-[0.92] md:text-[7.5vw]">
-          We design <span className="italic text-[var(--clay)]">stillness</span> — buildings that hold light, and lives.
+        <h2 className="font-display mt-8 max-w-6xl text-3xl sm:text-4xl md:text-5xl lg:text-[3.6vw] leading-[1.12]">
+          We design <span className="italic text-[var(--clay)]">stillness</span> —{" "}
+          <br className="hidden sm:block" />
+          buildings that hold light, and lives.
         </h2>
         <div className="mt-24 grid grid-cols-1 gap-10 md:grid-cols-12">
           <p className="col-span-5 col-start-1 text-lg leading-relaxed md:col-start-6">
@@ -334,16 +361,15 @@ function Materials() {
 
 function Metrics() {
   const m = [
-    { n: 184, s: "+", l: "Projects Completed" },
-    { n: 27, s: "", l: "Cities Across India" },
-    { n: 21, s: "", l: "Years of Practice" },
-    { n: 34, s: "", l: "Design Awards" },
+    { n: 300, s: "+", l: "Projects Completed" },
+    { n: 10, s: "+", l: "Cities Across India" },
+    { n: 14, s: "+", l: "Years of Practice" },
   ];
   return (
     <section className="bg-[var(--sand)] px-6 py-32 md:px-10 md:py-48">
       <div className="mx-auto max-w-[1600px]">
         <p className="text-hairline text-[var(--ink-soft)] mb-16">A Quiet Record — By the Numbers</p>
-        <div className="grid grid-cols-2 gap-y-16 md:grid-cols-4">
+        <div className="grid grid-cols-1 gap-y-16 sm:grid-cols-3">
           {m.map((x) => (
             <div key={x.l}>
               <div className="font-display text-[14vw] leading-none md:text-[7vw]">
@@ -445,7 +471,7 @@ function Index() {
       <CustomCursor />
       <div className="fixed left-0 top-0 z-[60] h-[2px] bg-[var(--clay)]" style={{ width: `${p * 100}%` }} />
       <Nav />
-      <Hero image={heroImg} />
+      <Hero image="/hero_image.jpeg" />
       <Marquee />
       <BrandPartners />
       <Featured />

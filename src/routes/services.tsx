@@ -23,7 +23,7 @@ function ServicesPage() {
       <Nav />
       <Hero 
         image={servicesHeroImg}
-        titleLine1="The Five" 
+        titleLine1="The Six" 
         titleLine2={<span className="text-[var(--clay)] italic">Disciplines.</span>} 
         description="A holistic approach to spaces — from architectural conception to bespoke interiors and native landscaping."
         buttonText="" // Hide the button
@@ -48,16 +48,17 @@ function ServicesPage() {
 export function Services({ onDisciplineClick }: { onDisciplineClick: (key: DisciplineKey) => void }) {
   const s = [
     { n: "01", t: "Architecture" as DisciplineKey, d: "Residences, retreats, cultural and commercial buildings from concept through construction." },
-    { n: "02", t: "Interior Design" as DisciplineKey, d: "Interiors conceived alongside the shell — from millwork to lighting temperature." },
-    { n: "03", t: "Landscaping" as DisciplineKey, d: "Native planting, water and stone as inseparable extensions of the architecture." },
-    { n: "04", t: "Renovation Works" as DisciplineKey, d: "Breathe new life into spaces through careful restoration and interior upgrades." },
-    { n: "05", t: "Project Management" as DisciplineKey, d: "End-to-end site supervision, vendor coordination, and seamless project execution." },
+    { n: "02", t: "Interior" as DisciplineKey, d: "Interiors conceived alongside the shell — from millwork to lighting temperature." },
+    { n: "03", t: "Modular Furniture" as DisciplineKey, d: "Precision-crafted kitchens, wardrobes, cots, office furniture, sofas, and accent pieces." },
+    { n: "04", t: "Landscaping" as DisciplineKey, d: "Native planting, water and stone as inseparable extensions of the architecture." },
+    { n: "05", t: "Renovation" as DisciplineKey, d: "Breathe new life into spaces through careful restoration and interior upgrades." },
+    { n: "06", t: "Project Management" as DisciplineKey, d: "End-to-end site supervision, vendor coordination, and seamless project execution." },
   ];
   return (
     <section id="services" className="bg-[var(--sand)] px-6 py-24 md:px-10 md:py-32">
       <div className="mx-auto max-w-[1600px]">
         <div className="flex items-end justify-between">
-          <p className="text-hairline text-[var(--ink-soft)]">Practice — Five Disciplines</p>
+          <p className="text-hairline text-[var(--ink-soft)]">Practice — Six Disciplines</p>
           <p className="font-display italic text-2xl hidden md:block">One studio.</p>
         </div>
         <ul className="mt-16 divide-y divide-[var(--ink)]/15 border-y border-[var(--ink)]/15">
