@@ -28,25 +28,25 @@ const projectsList: ProjectItem[] = [
     name: 'Mr. Aditya',
     location: 'Hyderabad, India',
     cover: {
-      src: '/projects/Mr. Aditya/2 (3).jpeg',
-      alt: 'Mr. Aditya — living room and architectural screen partition',
+      src: '/projects/Mr. Aditya/2 (1).jpeg',
+      alt: 'Mr. Aditya — photograph 1',
     },
     images: [
       {
-        src: '/projects/Mr. Aditya/2 (3).jpeg',
-        alt: 'Mr. Aditya — living room and architectural screen partition',
+        src: '/projects/Mr. Aditya/2 (1).jpeg',
+        alt: 'Mr. Aditya — photograph 1',
       },
       {
         src: '/projects/Mr. Aditya/2 (2).jpeg',
-        alt: 'Mr. Aditya — bedroom suite with integrated daybed nook',
+        alt: 'Mr. Aditya — photograph 2',
       },
       {
-        src: '/projects/Mr. Aditya/2 (1).jpeg',
-        alt: 'Mr. Aditya — foyer console and natural teak entryway',
+        src: '/projects/Mr. Aditya/2 (3).jpeg',
+        alt: 'Mr. Aditya — photograph 3',
       },
       {
         src: '/projects/Mr. Aditya/2 (4).jpeg',
-        alt: 'Mr. Aditya — vanity and floating study workstation',
+        alt: 'Mr. Aditya — photograph 4',
       },
     ],
   },
@@ -55,29 +55,29 @@ const projectsList: ProjectItem[] = [
     name: 'Mr. Mansa',
     location: 'Hyderabad, India',
     cover: {
-      src: '/projects/Mr.Mansa/WhatsApp Image 2026-10-10 at 3.09.30 PM.jpeg',
-      alt: 'Mr. Mansa — formal living lounge and solid teakwood diwan',
+      src: '/projects/Mr.Mansa/WhatsApp Image 2026-10-10 at 3.08.49 PM.jpeg',
+      alt: 'Mr. Mansa — photograph 1',
     },
     images: [
       {
-        src: '/projects/Mr.Mansa/WhatsApp Image 2026-10-10 at 3.09.30 PM.jpeg',
-        alt: 'Mr. Mansa — formal living lounge and solid teakwood diwan',
-      },
-      {
         src: '/projects/Mr.Mansa/WhatsApp Image 2026-10-10 at 3.08.49 PM.jpeg',
-        alt: 'Mr. Mansa — mandir sanctuary with backlit fluted marble',
-      },
-      {
-        src: '/projects/Mr.Mansa/WhatsApp Image 2026-10-10 at 3.10.08 PM.jpeg',
-        alt: 'Mr. Mansa — transitional threshold with timber and mirror ceiling',
+        alt: 'Mr. Mansa — photograph 1',
       },
       {
         src: '/projects/Mr.Mansa/WhatsApp Image 2026-10-10 at 3.09.15 PM.jpeg',
-        alt: 'Mr. Mansa — twin suite with arched wainscoting',
+        alt: 'Mr. Mansa — photograph 2',
+      },
+      {
+        src: '/projects/Mr.Mansa/WhatsApp Image 2026-10-10 at 3.09.30 PM.jpeg',
+        alt: 'Mr. Mansa — photograph 3',
+      },
+      {
+        src: '/projects/Mr.Mansa/WhatsApp Image 2026-10-10 at 3.10.08 PM.jpeg',
+        alt: 'Mr. Mansa — photograph 4',
       },
       {
         src: '/projects/Mr.Mansa/WhatsApp Image 2026-10-10 at 3.10.50 PM.jpeg',
-        alt: 'Mr. Mansa — modular kitchen in powder blue and black granite',
+        alt: 'Mr. Mansa — photograph 5',
       },
     ],
   },
@@ -86,29 +86,29 @@ const projectsList: ProjectItem[] = [
     name: 'My Home Tridaas',
     location: 'Hyderabad, India',
     cover: {
-      src: '/projects/my home tridaas/WhatsApp Image 2026-10-10 at 3.14.23 PM.jpeg',
-      alt: 'My Home Tridaas — dining hall and colonnade of triple Roman arches',
+      src: '/projects/my home tridaas/WhatsApp Image 2026-10-10 at 3.12.45 PM.jpeg',
+      alt: 'My Home Tridaas — photograph 1',
     },
     images: [
       {
+        src: '/projects/my home tridaas/WhatsApp Image 2026-10-10 at 3.12.45 PM.jpeg',
+        alt: 'My Home Tridaas — photograph 1',
+      },
+      {
         src: '/projects/my home tridaas/WhatsApp Image 2026-10-10 at 3.14.23 PM.jpeg',
-        alt: 'My Home Tridaas — dining hall and colonnade of triple Roman arches',
+        alt: 'My Home Tridaas — photograph 2',
       },
       {
         src: '/projects/my home tridaas/WhatsApp Image 2026-10-10 at 3.14.44 PM.jpeg',
-        alt: 'My Home Tridaas — stepped marble mandir sanctum',
+        alt: 'My Home Tridaas — photograph 3',
       },
       {
         src: '/projects/my home tridaas/WhatsApp Image 2026-10-10 at 3.14.54 PM.jpeg',
-        alt: 'My Home Tridaas — entry foyer and meditative Buddha console',
-      },
-      {
-        src: '/projects/my home tridaas/WhatsApp Image 2026-10-10 at 3.12.45 PM.jpeg',
-        alt: 'My Home Tridaas — master suite with vertical fluted teak cladding',
+        alt: 'My Home Tridaas — photograph 4',
       },
       {
         src: '/projects/my home tridaas/WhatsApp Image 2026-10-10 at 3.15.14 PM.jpeg',
-        alt: 'My Home Tridaas — bedroom with undulating wave headboard',
+        alt: 'My Home Tridaas — photograph 5',
       },
     ],
   },

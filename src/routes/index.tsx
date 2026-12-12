@@ -125,18 +125,18 @@ function BrandPartners() {
         <p className="text-center text-xs uppercase tracking-[0.3em] text-[var(--ink-soft)] mb-12">
           Trusted By Our Brand Partners
         </p>
-        <div className="flex flex-wrap items-center justify-center gap-x-10 gap-y-8 md:gap-x-14 md:gap-y-10">
+        <div className="flex flex-wrap items-center justify-center gap-4 md:gap-6">
           {logos.map((logo) => (
             <div
               key={logo.name}
-              className="flex h-12 w-28 md:h-14 md:w-32 items-center justify-center"
+              className="flex h-20 w-36 md:h-24 md:w-44 items-center justify-center rounded-xl bg-white px-5 py-3.5 shadow-sm ring-1 ring-[var(--ink)]/10 transition-all duration-300 hover:-translate-y-1 hover:shadow-md hover:ring-[var(--clay)]/50"
               title={logo.name}
             >
               <img
                 src={logo.src}
                 alt={logo.name}
                 loading="lazy"
-                className={`max-h-full max-w-full object-contain grayscale opacity-75 transition-all duration-300 hover:grayscale-0 hover:opacity-100 ${
+                className={`max-h-full max-w-full object-contain opacity-100 transition-transform duration-300 hover:scale-105 ${
                   logo.invert ? "invert" : ""
                 }`}
               />
@@ -197,7 +197,7 @@ function Works() {
   const items = [
     {
       id: "mr-aditya",
-      img: "/projects/Mr. Aditya/2 (3).jpeg",
+      img: "/projects/Mr. Aditya/2 (1).jpeg",
       name: "Mr. Aditya",
       place: "Private Interior",
       year: "2024",
@@ -205,7 +205,7 @@ function Works() {
     },
     {
       id: "mr-mansa",
-      img: "/projects/Mr.Mansa/WhatsApp Image 2026-10-10 at 3.09.30 PM.jpeg",
+      img: "/projects/Mr.Mansa/WhatsApp Image 2026-10-10 at 3.08.49 PM.jpeg",
       name: "Mr. Mansa",
       place: "Family Interior",
       year: "2024",
@@ -213,7 +213,7 @@ function Works() {
     },
     {
       id: "my-home-tridaas",
-      img: "/projects/my home tridaas/WhatsApp Image 2026-10-10 at 3.14.23 PM.jpeg",
+      img: "/projects/my home tridaas/WhatsApp Image 2026-10-10 at 3.12.45 PM.jpeg",
       name: "My Home Tridaas",
       place: "High-Rise Interior",
       year: "2024",
